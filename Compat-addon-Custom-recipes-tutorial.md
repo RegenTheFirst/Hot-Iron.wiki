@@ -17,3 +17,5 @@ Most of Hot Iron's recipe types (Heating, Polishing, Cooling, Copping, Smelting 
     "count": 4
   }
 }`
+
+## You can find mod's recipe files to use as an example in this repository in data/hot_iron/recipes
