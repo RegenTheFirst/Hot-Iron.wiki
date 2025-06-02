@@ -18,4 +18,6 @@ Most of Hot Iron's recipe types (Heating, Polishing, Cooling, Copping, Smelting 
   }
 }`
 
-## You can find mod's recipe files to use as an example in this repository in data/hot_iron/recipes
+#### You can find mod's recipe files to use as an example in this repository in data/hot_iron/recipes
+
+Recipes for Forging (Crafting using a Smithing Anvil) work slightly differenrly. They have 9 input values instead of 1, each line corresponds to Anvil's 3x3 grid slot, starting from the left slot of the most upper row
